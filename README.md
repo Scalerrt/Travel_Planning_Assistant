@@ -8,11 +8,10 @@
 
 - **前端**: Vue 3 + Vite + Pinia + Tailwind CSS
 - **后端**: FastAPI + Python 3.11
-- **Agent框架**: LangChain + LangGraph
-- **LLM**: Qwen-Plus (DashScope)
+- **Agent框架**: LangChain 
+- **LLM**: Qwen3-max (DashScope)
 - **数据协议**: MCP (Model Context Protocol)
 - **向量存储**: FAISS
-- **会话管理**: Redis (可选)
 
 ## 快速开始
 
