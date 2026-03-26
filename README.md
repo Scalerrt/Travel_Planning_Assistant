@@ -62,7 +62,7 @@ npm install && npm run dev
 ## 项目结构
 
 ```
-china-travel-pro/
+A2A_Trivale_Planning_Asisstant/
 ├── src/
 │   ├── agent_core/         # Multi-Agent 智能层
 │   │   ├── agents/         # 专业 Agent 实现
