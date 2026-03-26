@@ -95,17 +95,16 @@ A2A_Trivale_Planning_Asisstant/
 | Attraction | LangChain | 景点推荐与游玩建议 |
 | Food | LangChain | 美食推荐与餐厅信息 |
 | Transport | LangChain | 交通查询与出行建议 |
-| Budget | LangChain | 预算规划与费用估算 |
+
 
 ### 数据层 Agent (MCP)
 
 | Agent | 端口 | 数据源 |
 |-------|------|--------|
-| Weather | MCP | 墨迹天气 |
+| Weather | MCP | 天气 |
 | Transport | MCP | 12306火车票 |
 | Attraction | MCP | 高德地图POI |
 | Food | MCP | 高德地图POI |
-| Guide | MCP | 抖音达人推荐 |
 
 ## API 端点
 
